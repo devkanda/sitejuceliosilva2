@@ -87,3 +87,11 @@
   .pair figure{overflow:hidden;background:#e9e4da}
   .pair img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;object-position:center}
 }
+
+/* Exibe o comprimento completo no case de Mega Hair */
+.feature-images figure:first-child img,
+.feature-images figure:last-child img{
+  height:auto;
+  object-fit:contain;
+  object-position:center;
+}
