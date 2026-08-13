@@ -81,3 +81,9 @@
   .hero-portrait>img{object-position:center 30%}
   .hero-person-tag{left:14px;right:14px;bottom:14px;border-radius:12px;padding:15px 17px}
 }
+
+/* Mantém os resultados completos no celular, sem recorte lateral */
+@media(max-width:850px){
+  .pair figure{overflow:hidden;background:#e9e4da}
+  .pair img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;object-position:center}
+}
