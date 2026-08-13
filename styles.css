@@ -96,12 +96,19 @@
   object-position:center;
 }
 
+@media(min-width:851px){
+  .feature-images{
+    grid-template-columns:1.18fr 1fr;
+    gap:10px;
+  }
+}
+
 @media(max-width:850px){
   .feature-images{
-    width:100%;
-    grid-template-columns:1.05fr 1fr;
+    width:calc(100% + 24px);
+    grid-template-columns:1.13fr 1fr;
     gap:10px;
-    margin:0 0 -52px;
+    margin:0 -12px -52px;
   }
   .feature-images img{border-radius:14px}
 }
