@@ -122,3 +122,22 @@
   .result-card{min-width:calc(100vw - 24px)}
   .result-card>span{text-align:center}
 }
+
+/* Navegação da galeria no desktop */
+.results-navigation{align-self:end}
+.results-navigation>p{font-size:12px;line-height:1.7;color:#777;margin:0}
+.results-hint-mobile{display:none}
+.result-controls{display:flex;align-items:center;gap:13px;margin-top:22px}
+.result-controls button{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);font:300 18px var(--sans);cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.result-controls button:hover,.result-controls button:focus-visible{background:var(--green);border-color:var(--green);color:#fff;transform:translateY(-2px)}
+.result-counter{min-width:47px;text-align:center;font-size:9px;letter-spacing:.15em;color:#6d706a}
+
+@media(min-width:851px){
+  .result-track{padding-right:calc(100vw - min(720px,75vw))}
+}
+
+@media(max-width:850px){
+  .results-hint-desktop,.result-controls{display:none}
+  .results-hint-mobile{display:inline}
+  .results-navigation{margin-top:25px}
+}
