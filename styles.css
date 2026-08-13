@@ -132,12 +132,10 @@
 .result-controls button:hover,.result-controls button:focus-visible{background:var(--green);border-color:var(--green);color:#fff;transform:translateY(-2px)}
 .result-counter{min-width:47px;text-align:center;font-size:9px;letter-spacing:.15em;color:#6d706a}
 
-@media(min-width:851px){
-  .result-track{padding-right:calc(100vw - min(720px,75vw))}
-}
-
 @media(max-width:850px){
   .results-hint-desktop,.result-controls{display:none}
   .results-hint-mobile{display:inline}
   .results-navigation{margin-top:25px}
 }
+
+.result-card>span{text-align:center}
